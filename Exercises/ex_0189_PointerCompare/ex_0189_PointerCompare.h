@@ -8,5 +8,5 @@
 // Local includes
 
 // Function prototypes
-
+int ex_0189_PointerCompare(int *first, int*seconde, int size );
 #endif // EX_0189_POINTERCOMPARE_H

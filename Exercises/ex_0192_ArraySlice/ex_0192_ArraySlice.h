@@ -8,5 +8,5 @@
 // Local includes
 
 // Function prototypes
-
+int ex_0192_ArraySlice(int *source,int size,int start,int end,int *destination);
 #endif // EX_0192_ARRAYSLICE_H

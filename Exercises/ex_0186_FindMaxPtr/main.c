@@ -8,6 +8,8 @@
 
 int main(void)
 {
-
+  int values[] = {4};
+  int *p = ex_0186_FindMaxPtr(values, 1);
+  printf("%d",*p);
   return 0;
 }

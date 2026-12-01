@@ -4,9 +4,9 @@
 #define EX_0182_STRINGVIAPTR_H
 
 // Standard includes
-
+#include <stdio.h>
 // Local includes
 
 // Function prototypes
-
+int ex_0182_StringViaPtr(const char *text);
 #endif // EX_0182_STRINGVIAPTR_H

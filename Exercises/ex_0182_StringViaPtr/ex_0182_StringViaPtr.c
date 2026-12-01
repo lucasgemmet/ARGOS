@@ -7,3 +7,15 @@
 
 // Function definitions
 // TODO: implement ex_0182_StringViaPtr
+int ex_0182_StringViaPtr(const char *text)
+{
+    int i = 0;
+    int number = 0;
+    while (text[i]!='\0')
+    {
+        number++;
+        i++;
+    }
+    
+    return number;
+}

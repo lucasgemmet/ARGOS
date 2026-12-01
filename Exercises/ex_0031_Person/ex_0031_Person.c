@@ -35,11 +35,29 @@ void ex_0031_Person(void)
     printf("Persons less than 80 years old:\n");
     for(int i = 0;i<nombre_person;++i)
     {
-        if((2026-personne[i].birthday)<80)
+        if((2020-personne[i].birthday)<80)
         {
-            printf("%s %s %d\n",personne[i].prenom,personne[i].nom,2026-personne[i].birthday);
+            printf("%s %s %d years\n",personne[i].prenom,personne[i].nom,2020-personne[i].birthday);
         }
         
     }
+    Person alphabetical_a = {"a "," a",0};
+    Person alphabetical_z;
     
+    for(int i =0;i<nombre_person;++i)
+    {
+        if(0<strcmp(alphabetical_a.nom,personne[i].nom))
+        {
+            alphabetical_a = personne[i];
+        }
+        if(0>strcmp(alphabetical_z.nom,personne[i].nom))
+        {
+            alphabetical_z = personne[i];
+        }
+
+    }
+    printf("\nAlphabetic order:\n");
+    printf("The first is: %s\n",alphabetical_a.nom);
+    printf("The last is: %s\n",alphabetical_z.nom);
+
 }
