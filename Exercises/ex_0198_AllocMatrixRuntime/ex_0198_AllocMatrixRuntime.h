@@ -8,5 +8,5 @@
 // Local includes
 
 // Function prototypes
-
+int *ex_0198_AllocMatrixRuntime(int row,int cols);
 #endif // EX_0198_ALLOCMATRIXRUNTIME_H

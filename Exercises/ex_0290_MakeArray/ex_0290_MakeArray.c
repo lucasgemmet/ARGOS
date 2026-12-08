@@ -8,3 +8,12 @@
 
 // Function definitions
 // TODO: implement ex_0290_MakeArray
+int *ex_0290_MakeArray(size_t n)
+{
+    int *tab = malloc(n*sizeof(int));
+    for(size_t i=0;i<n;++i)
+    {
+        tab[i]=i+1;
+    }
+    return tab;
+}

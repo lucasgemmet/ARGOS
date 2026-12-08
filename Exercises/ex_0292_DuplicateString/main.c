@@ -9,6 +9,8 @@
 
 int main(void)
 {
+  char *copy = ex_0292_DuplicateString("");
 
+  printf("%s",copy);
   return 0;
 }
