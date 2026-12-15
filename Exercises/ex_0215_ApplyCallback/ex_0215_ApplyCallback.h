@@ -4,9 +4,11 @@
 #define EX_0215_APPLYCALLBACK_H
 
 // Standard includes
-
+#include <stdio.h>
 // Local includes
 
 // Function prototypes
+int ex_0215_ApplyCallback(const int *events,int count,int code,void (*handler)(int));
+
 
 #endif // EX_0215_APPLYCALLBACK_H

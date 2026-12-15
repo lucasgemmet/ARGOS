@@ -9,5 +9,6 @@
 // TODO: implement ex_0035_ResetPointer
 void ex_0035_ResetPointer(int **a)
 {
+    
     *a=NULL;
 }

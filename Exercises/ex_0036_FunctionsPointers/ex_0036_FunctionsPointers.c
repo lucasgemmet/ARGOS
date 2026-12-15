@@ -7,3 +7,12 @@
 
 // Function definitions
 // TODO: implement ex_0036_FunctionsPointers
+void ex_0036_FunctionsPointers(double *array,int size,double(*f)(double))
+{
+    double c = 0;
+    for(int i = 0;i<size;++i)
+    {
+        c = f(array[i]);
+        array[i]= c; 
+    }
+}
